@@ -1,7 +1,7 @@
 # Change baseurl before deploy
-baseurl = "https://sursky.github.io/huhugo/"
+baseurl = "http://galtskova.ru/"
 languageCode = "ru-ru"
-title = "Личная страница преподавателя"
+title = "Личная страница преподавателя Гальцковой Юлии Михайловны"
 
 # Theme i18n support
 # Available values: en, fr, id, ja, ko, pt-br, zh-cn, zh-tw, es, de, nl, it, th, el, uk, ar
