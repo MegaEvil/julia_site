@@ -1,0 +1,175 @@
+# Секции, которые будут отображаться на главной странице
+mainSections = ["post"]
+# Выводить полный контент в RSS
+rssFullContent = true
+favicon = "/favicon.png"
+
+[footer]
+since = 2025           # год создания сайт
+customText = ""
+hugo = false           # скрыть "Создано при помощи Hugo"
+theme = false          # скрыть информацию о теме
+
+[dateFormat]
+published = "02 Jan 2006"
+lastUpdated = "02 Jan 2006 15:04 MST"
+
+[sidebar]
+emoji = "📚"
+subtitle = "Личная страница преподавателя информационных технологий"
+
+[sidebar.avatar]
+enabled = true            # включить/выключить отображение аватара
+local = true              # использовать локальный файл
+src = "img/avatar.png"    # путь к файлу аватара
+
+# Настройки отображения статей
+[article]
+headingAnchor = false
+math = false
+readingTime = true
+
+# Тема доступности для слабовидящих
+[accessibility]
+enabled = true      # включить режим доступности
+
+[colorScheme]
+toggle = false      # переключение цветовой схемы
+default = "light"   # выбрать подходящую по умолчанию
+
+[metrika]
+    countercode = "12345678" # Замените на ваш реальный номер счетчика (нужно протестировать)
+
+[vk]
+  appId = "5165443"  # Замените на ваш реальный ID
+  
+  # Ссылка на группу VK (для кнопки при ошибке)
+  groupUrl = "https://vk.com/your_group"
+  
+#   # Дополнительные настройки (опционально)
+#   widgetLimit = 10
+#   widgetWidth = "100%"
+#   widgetHeight = "auto"
+  
+#   # Включить/выключить виджет глобально
+#   enabled = true
+
+[article.license]
+enabled = false
+default = "Licensed under CC BY-NC-SA 4.0"
+
+## Виджеты для главной страницы и страниц контента
+[[widgets.homepage]]
+type = "search"
+
+[[widgets.homepage]]
+type = "archives"
+
+[widgets.homepage.params]
+limit = 5
+
+[[widgets.homepage]]
+type = "categories"
+
+[widgets.homepage.params]
+limit = 10
+
+[[widgets.homepage]]
+type = "tag-cloud"
+
+[widgets.homepage.params]
+limit = 10
+
+[[widgets.page]]
+type = "toc"
+
+[opengraph.twitter]
+site = ""
+card = "summary_large_image"
+
+[defaultImage.opengraph]
+enabled = false
+local = false
+src = ""
+
+[imageProcessing.cover]
+enabled = true
+
+[imageProcessing.content]
+enabled = true
+
+## Comments
+[comments]
+enabled = false
+provider = "disqus"
+
+[comments.disqusjs]
+shortname = ""
+apiUrl = ""
+apiKey = ""
+admin = ""
+adminLabel = ""
+
+[comments.utterances]
+repo = ""
+issueTerm = "pathname"
+label = ""
+
+[comments.remark42]
+host = ""
+site = ""
+locale = ""
+
+[comments.vssue]
+platform = ""
+owner = ""
+repo = ""
+clientId = ""
+clientSecret = ""
+autoCreateIssue = false
+
+[comments.waline]
+serverURL = ""
+lang = ""
+visitor = ""
+avatar = ""
+emoji = ["https://cdn.jsdelivr.net/gh/walinejs/emojis/weibo"]
+requiredMeta = ["name", "email", "url"]
+placeholder = ""
+
+[comments.waline.locale]
+admin = "Admin"
+
+[comments.twikoo]
+envId = ""
+region = ""
+path = ""
+lang = ""
+
+[comments.cactus]
+defaultHomeserverUrl = "https://matrix.cactus.chat:8448"
+serverName = "cactus.chat"
+siteName = ""
+
+[comments.giscus]
+repo = ""
+repoID = ""
+category = ""
+categoryID = ""
+mapping = ""
+lightTheme = ""
+darkTheme = ""
+reactionsEnabled = 1
+emitMetadata = 0
+
+[comments.gitalk]
+owner = ""
+admin = ""
+repo = ""
+clientID = ""
+clientSecret = ""
+
+[comments.cusdis]
+host = ""
+id = ""
+
