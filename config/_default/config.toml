@@ -1,5 +1,5 @@
 # Change baseurl before deploy
-baseurl = "http://galtskova.ru/"
+baseurl = "http://www.galtskova.ru/"
 languageCode = "ru-ru"
 title = "Личная страница преподавателя Гальцковой Юлии Михайловны"
 
